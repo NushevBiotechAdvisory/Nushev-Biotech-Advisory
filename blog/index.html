@@ -1,24 +1,30 @@
 ---
 layout: default
 title: Blog
+description: Articles by Traiche Nushev, M.D. on clinical operations, study start-up, CRO partnerships and the clinical research market in Europe.
 permalink: /blog/
 ---
 <div class="page-hero">
-<h1>Blog</h1>
-<p>Notes on clinical development strategy, fundraising, and regulatory pathways for emerging biotech and pharma companies.</p>
+  <div class="wrap">
+    <h1>Blog</h1>
+    <p>Notes on clinical operations, study start-up, CRO partnerships and the clinical research market, from 20+ years of running trials.</p>
+  </div>
 </div>
 <main>
-{% if site.posts.size > 0 %}
-<div class="blog-list">
-{% for post in site.posts %}
-<a class="blog-card" href="{{ post.url | relative_url }}">
-<div class="blog-date">{{ post.date | date: "%B %-d, %Y" }}</div>
-<h2>{{ post.title }}</h2>
-<p>{% if post.excerpt %}{{ post.excerpt | strip_html | truncate: 160 }}{% endif %}</p>
-</a>
-{% endfor %}
-</div>
-{% else %}
-<p class="blog-empty">No posts yet — check back soon.</p>
-{% endif %}
+  <div class="narrow">
+  {% if site.posts.size > 0 %}
+    <div class="blog-list">
+    {% for post in site.posts %}
+      <a class="blog-card" href="{{ post.url | relative_url }}">
+        <div class="blog-date">{{ post.date | date: "%B %-d, %Y" }}</div>
+        <h2>{{ post.title }}</h2>
+        <p>{% if post.description %}{{ post.description }}{% else %}{{ post.excerpt | strip_html | truncate: 180 }}{% endif %}</p>
+        <span class="more">Read article &rarr;</span>
+      </a>
+    {% endfor %}
+    </div>
+  {% else %}
+    <p class="blog-empty">No posts yet. Check back soon.</p>
+  {% endif %}
+  </div>
 </main>
