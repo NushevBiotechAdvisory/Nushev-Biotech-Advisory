@@ -1,13 +1,19 @@
-title: Nushev Biotech Advisory
+title: Nushev Biotech
 description: >-
-  Clinical development strategy, fundraising, and regulatory insights from
-  Nushev Biotech Advisory.
+  Fractional clinical development leadership for small-to-mid-sized biotechs,
+  and a CRO alliance with partners in 11 European countries. Articles by
+  Traiche Nushev, M.D.
+author: Traiche Nushev, M.D.
 url: "https://nushevbiotech.com"
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
+feed:
+  path: feed.xml
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - fonts/LICENSE-Inter.txt
